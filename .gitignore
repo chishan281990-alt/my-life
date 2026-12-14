@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+my-life-*.json
+my-life-*.csv
+.playwright-mcp/
